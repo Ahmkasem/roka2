@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Dr. Israa Clinic</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+    }
+
+    header {
+      background: #2c7be5;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .hero {
+      background-image: url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 25px;
+      background-color: #28a745;
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      border-radius: 5px;
+    }
+
+    .section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .section img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h2>Dr. Israa Clinic</h2>
+</header>
+
+<section class="hero">
+  <h1>Welkom bij onze kliniek</h1>
+  <p>Professionele zorg met de hoogste kwaliteit</p>
+
+  <a href="https://calendly.com/ahm-cyprus/new-meeting" target="_blank" class="btn">
+    Boek nu uw afspraak
+  </a>
+</section>
+
+<section class="section">
+  <h2>Onze Diensten</h2>
+  <p>Wij bieden professionele medische zorg voor al onze patiënten.</p>
+  <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118">
+</section>
+
+<footer>
+  <p>© 2026 Dr. Israa Clinic</p>
+</footer>
+
+</body>
+</html>
